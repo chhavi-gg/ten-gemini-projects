@@ -48,7 +48,7 @@ def say(text):
     return [{"type": "model_output", "content": [{"type": "text", "text": text}]}]
 
 
-def call(name, **arguments):
+def call(name, /, **arguments):
     """A practice request to use a tool, in the same shape as a real one."""
     return [{"type": "function_call", "id": f"practice-{name}", "name": name, "arguments": arguments}]
 
