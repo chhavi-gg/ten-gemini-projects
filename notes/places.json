@@ -1,0 +1,6 @@
+[
+  {"name": "National Museum", "indoors": true, "price": 20},
+  {"name": "National Rail Museum", "indoors": true, "price": 50},
+  {"name": "Lodhi Garden", "indoors": false, "price": 0},
+  {"name": "Sunder Nursery", "indoors": false, "price": 50}
+]
