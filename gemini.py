@@ -11,6 +11,9 @@ MODEL = os.environ.get("GEMINI_MODEL", "gemini-helium")
 EMBEDDER = "gemini-embedding-2"
 KEY = os.environ.get("GEMINI_API_KEY")
 
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")  # So ₹ and emoji also work when you save the output to a file on Windows.
+
 if not KEY:
     print("Practice mode: these replies are examples. Set GEMINI_API_KEY to talk to the real model.\n", file=sys.stderr)
 
